@@ -1,4 +1,3 @@
-# Microcontroller Boards
 ### Supported Boards
 As of the latest version the following boards are supported:
 - Arduino Nano [tested]
