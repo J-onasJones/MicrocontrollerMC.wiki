@@ -4,6 +4,12 @@ As of the latest version the following boards are supported (and their's ID's fo
 - Arduino Pro Mini: `A-pro_mini`
 - Arduino Uno: `A-uno`
 
+| Board Name | config ID | Default |
+| ------------- |:-------------:| -----:|
+| Arduino Nano | `A-nano` | YES |
+| Arduino Pro Mini | `A-pro_mini` | - |
+| Arduino Uno | `A-uno` | - |
+
 ### Planned Boards
 The following boards are planned to be added to the mod but are not yet implemented:
 - Raspberry PI Pico
