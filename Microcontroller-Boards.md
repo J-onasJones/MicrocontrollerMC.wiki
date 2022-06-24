@@ -1,8 +1,8 @@
 ### Supported Boards
-As of the latest version the following boards are supported:
-- Arduino Nano [tested]
-- Arduino Pro Mini
-- Arduino Uno
+As of the latest version the following boards are supported (and their's ID's for the config file):
+- Arduino Nano [tested]: `A-nano`
+- Arduino Pro Mini: `A-pro_mini`
+- Arduino Uno: `A-uno`
 
 ### Planned Boards
 The following boards are planned to be added to the mod but are not yet implemented:
