@@ -1,1 +1,1 @@
-Visit this projects website at [jonasjones.me/MicrocontrollerMC](https://jonasjones.me/MicrocontrollerMC) and my YouTube channel [Jonas_Jones](https://youtube.com/JonasJonesJonasJones)
+Visit this projects website at [jonasjones.me](https://jonasjones.me/MicrocontrollerMC) and my YouTube channel [Jonas_Jones](https://youtube.com/JonasJonesJonasJones)
